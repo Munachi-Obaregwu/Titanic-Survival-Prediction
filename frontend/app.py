@@ -97,7 +97,7 @@ if submitted:
             response = requests.post(
                 PREDICT_URL,
                 json=passenger_data,
-                timeout=30
+                timeout=120
             )
 
             response.raise_for_status()
