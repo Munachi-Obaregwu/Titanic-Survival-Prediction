@@ -7,7 +7,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # API address
-API_URL = os.getenv("API_URL")
+# API_URL = os.getenv("API_URL")
+API_URL = st.secrets.get("API_URL", os.getenv("API_URL"))
 
 if not API_URL:
     raise ValueError("API_URL is missing. Check your .env file.")
