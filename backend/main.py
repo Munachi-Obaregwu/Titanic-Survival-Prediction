@@ -6,7 +6,8 @@ from pydantic import BaseModel, Field
 from pathlib import Path
 
 # Locate and load the trained pipeline
-model = joblib.load("models/titanic_pipeline.pkl")
+MODEL_PATH = Path(__file__).resolve().parent / "models" / "titanic_pipeline.pkl"
+model = joblib.load(MODEL_PATH)
 
 # Create the FastAPI application
 app = FastAPI(
