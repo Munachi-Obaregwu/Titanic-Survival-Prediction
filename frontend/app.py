@@ -1,4 +1,3 @@
-# To start your streamlit app, use "streamlit run app.py (or any other file name)", if you're not in a virtual environment use "python -m" before it
 import os
 import requests
 import streamlit as st
